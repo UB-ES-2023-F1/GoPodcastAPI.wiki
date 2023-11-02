@@ -1,11 +1,19 @@
 ### Create new user
 `POST '/user'` \
-JSON body required fields: 'username', 'email', 'password'
+Required fields: 'username', 'email', 'password'
 
 ### Login
 `POST '/login'` \
-JSON body required fields: 'email', 'password'
+Required fields: 'email', 'password'
 
 ### Logout
 `POST '/logout'` \
-JSON body required fields: None
+Required fields: None
+
+### Create Podcast
+`POST '/podcasts'` \
+Required fields: 'cover', 'name', 'description'
+
+### Create Episode
+`POST '/podcasts'` \
+Required fields: 'audio', 'title', 'description'
