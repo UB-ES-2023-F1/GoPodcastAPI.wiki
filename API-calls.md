@@ -10,10 +10,10 @@ Required fields: 'email', 'password'
 `POST '/logout'` \
 Required fields: None
 
-### Create Podcast
+### Create podcast
 `POST '/podcasts'` \
 Required fields: 'cover', 'name', 'description'
 
-### Create Episode
+### Create episode
 `POST '/podcasts'` \
 Required fields: 'audio', 'title', 'description'
