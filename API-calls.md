@@ -1,19 +1,21 @@
 ### Create new user
 `POST '/user'` \
-Required fields: 'username', 'email', 'password'
+JSON with fields: 'username', 'email', 'password'.
 
 ### Login
 `POST '/login'` \
-Required fields: 'email', 'password'
+JSON with fields: 'email', 'password'.\
+Sets JWT as HttpOnly cookie.
 
 ### Logout
 `POST '/logout'` \
-Required fields: None
+No body.\
+Unsets JWT cookie.
 
 ### Create podcast
 `POST '/podcasts'` \
-Required fields: 'cover', 'name', 'description'
+FormData with fields: 'cover', 'name', 'description'.
 
 ### Create episode
-`POST '/podcasts'` \
-Required fields: 'audio', 'title', 'description'
+`POST '/podcasts/<id_podcast>/episodes'` \
+FormData with fields: 'audio', 'title', 'description'.
