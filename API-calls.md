@@ -14,8 +14,10 @@ Unsets JWT cookie.
 
 ### Create podcast
 `POST '/podcasts'` \
-FormData with fields: 'cover', 'name', 'description'.
+FormData with fields: 'cover', 'name', 'description'.\
+Returns string 'id' of the newly created podcast.
 
 ### Create episode
 `POST '/podcasts/<id_podcast>/episodes'` \
-FormData with fields: 'audio', 'title', 'description'.
+FormData with fields: 'audio', 'title', 'description'.\
+Returns string 'id' of the newly created episode.
