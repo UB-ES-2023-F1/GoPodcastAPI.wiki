@@ -28,4 +28,5 @@ FormData with fields: 'current_sec'.
 
 ### Retrieve the current second of playback of an episode for a user
 `GET '/get_current_sec/<id_episode>'` \
+No body.\
 Returns 'current_sec' of the episode by the user.
