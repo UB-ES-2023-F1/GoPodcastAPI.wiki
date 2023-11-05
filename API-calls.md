@@ -26,6 +26,6 @@ Returns string 'id' of the newly created episode.
 `PUT '/update_current_sec/<id_episode>'` \
 FormData with fields: 'current_sec'.
 
-### Modify the current second of playback of an episode for a user
+### Retrieve the current second of playback of an episode for a user
 `GET '/get_current_sec/<id_episode>'` \
 Returns 'current_sec' of the episode by the user.
