@@ -22,10 +22,10 @@ Returns string 'id' of the newly created podcast.
 FormData with fields: 'audio', 'title', 'description'.\
 Returns string 'id' of the newly created episode.
 
-### Update the current second of playback of an episode by a user
+### Update the current second of playback of an episode for a user
 `PUT '/update_current_sec/<id_episode>'` \
 FormData with fields: 'current_sec'.
 
-### Update the current second of playback of an episode by a user
+### Update the current second of playback of an episode for a user
 `GET '/get_current_sec/<id_episode>'` \
 Returns 'current_sec' of the episode by the user.
