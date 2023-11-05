@@ -30,3 +30,24 @@ FormData with fields: 'current_sec'.
 `GET '/get_current_sec/<id_episode>'` \
 No body.\
 Returns 'current_sec' of the episode by the user.
+
+### Retrieve the different categories of podcasts
+`GET '/categories'` \
+No body.\
+Returns a list of categories.
+`[{ id: 1, image_url: 'img1.jpg', title: 'Pop' }, { id: 2, image_url: 'img2.jpg', title: 'Suspense' }]`
+
+### Retrieve all the podcasts.
+`GET '/podcasts'` \
+No body.\
+Returns a list of podcasts.
+
+### Retrieve a single podcast based on its id.
+`GET '/podcasts/<podcastId>'` \
+No body.\
+Returns a single podcast.
+
+### Retrieve all the popular podcasts.
+`GET '/populars'` \
+No body.\
+Returns a list of popular podcasts.
