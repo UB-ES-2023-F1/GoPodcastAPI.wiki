@@ -51,3 +51,23 @@ Returns a single podcast.
 `GET '/populars'` \
 No body.\
 Returns a list of popular podcasts.
+
+## Stream Later
+### Retrieve stream later
+`GET /stream_later`\
+No body.\
+Return the episodes in the stream later list of the authenticated user.
+```
+{
+    id: string,
+    title: string,
+    description: string,
+    id_podcast: string,
+}[]
+```
+### Add episode to stream later
+`POST /stream_later`\
+JSON with field `id`, the id of the episode to add.
+### Remove episode from stream later
+`DELETE /stream_later/<id>`\
+No body.
