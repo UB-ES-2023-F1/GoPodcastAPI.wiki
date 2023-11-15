@@ -54,7 +54,7 @@ Returns a list with all the episodes of the given podcast id
 
 ### Retrieve the audio of a given episode.
 `GET '/episodes/<id_episode>/audio'` \
-No body.\
+No body.
 
 ### Retrieve all the popular podcasts.
 `GET '/populars'` \
