@@ -43,9 +43,18 @@ No body.\
 Returns a list of podcasts.
 
 ### Retrieve a single podcast based on its id.
-`GET '/podcasts/<podcastId>'` \
+`GET '/podcasts/<id_podcast>'` \
 No body.\
 Returns a single podcast.
+
+### Retrieve all episodes of a podcast.
+`GET '/podcasts/<id_podcast>/episodes'` \
+No body.\
+Returns a list with all the episodes of the given podcast id
+
+### Retrieve the audio of a given episode.
+`GET '/episodes/<id_episode>/audio'` \
+No body.\
 
 ### Retrieve all the popular podcasts.
 `GET '/populars'` \
