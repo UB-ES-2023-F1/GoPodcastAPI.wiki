@@ -80,3 +80,9 @@ JSON with field `id`, the id of the episode to add.
 ### Remove episode from stream later
 `DELETE /stream_later/<id>`\
 No body.
+
+## User Profile
+### Retrieve user information
+`GET /user/<user_id>`
+JSON with field `name`, `bio` and `type` 
+(type is user or author based on podcast upload status)
