@@ -86,3 +86,11 @@ No body.
 `GET /user/<user_id>`
 JSON with field `name`, `bio` and `type` 
 (type is user or author based on podcast upload status)
+
+### Return all categories
+`GET '/categories'` \
+Returns a list with all the categories
+
+### Podcasts of a certain category
+`GET '/podcasts/categories/<category>'` \
+Returns a list with all the podcasts with category="category"
