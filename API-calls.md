@@ -81,6 +81,33 @@ JSON with field `id`, the id of the episode to add.
 `DELETE /stream_later/<id>`\
 No body.
 
+## Favorites
+### Retrieve favorites
+`GET /favorites`\
+No body.\
+Return the podcasts in the favorites list of the authenticated user.
+```
+{
+    id: string,
+    name: string,
+    description: string,
+    summary: string,
+    cover: string,
+    id_author: string,
+    author: {
+        id: string
+        username: string
+    },
+    category: string,
+}[]
+```
+### Add episode to favorites
+`POST /favorites`\
+JSON with field `id`, the id of the podcast to add.
+### Remove podcast from favorites
+`DELETE /favorites/<id>`\
+No body.
+
 ## User Profile
 ### Retrieve user information
 `GET /user/<user_id>`
