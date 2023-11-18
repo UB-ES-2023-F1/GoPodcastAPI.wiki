@@ -65,7 +65,7 @@ Returns a list of popular podcasts.
 ### Retrieve stream later
 `GET /stream_later`\
 No body.\
-Return the episodes in the stream later list of the authenticated user.
+Returns the episodes in the stream later list of the authenticated user.
 ```
 {
     id: string,
@@ -85,7 +85,7 @@ No body.
 ### Retrieve favorites
 `GET /favorites`\
 No body.\
-Return the podcasts in the favorites list of the authenticated user.
+Returns the podcasts in the favorites list of the authenticated user.
 ```
 {
     id: string,
@@ -107,6 +107,32 @@ JSON with field `id`, the id of the podcast to add.
 ### Remove podcast from favorites
 `DELETE /favorites/<id>`\
 No body.
+
+## Comments
+### Retrieve comments of episode
+`GET /episodes/<id_episode>/comments`\
+No body.\
+Return the list of comments of the episode.
+```
+{
+    id: string,
+    content: string,
+    created_at: string,
+    id_episode: string,
+    id_user: string,
+    user: {
+        id: string,
+        username: string,
+    },
+}
+```
+### Add comment to episode
+`POST /episodes/<id_episode>/comments`\
+JSON with field `content`, with the content of the comment.
+### Remove comment from episode
+`DELETE /episodes/<id_episode>/comments/<id_comment>` or `DELETE /comments/<id_comment>`\
+No body.
+
 
 ## User Profile
 ### Retrieve user information
