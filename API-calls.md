@@ -114,6 +114,10 @@ No body.
 JSON with field `name`, `bio` and `type` 
 (type is user or author based on podcast upload status)
 
+## Retrieve users published podcasts
+`GET /my_podcasts`
+Returns a list with all the podcasts created by the user
+
 ### Return all categories
 `GET '/categories'` \
 Returns a list with all the categories
