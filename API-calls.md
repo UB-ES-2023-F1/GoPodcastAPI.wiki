@@ -152,7 +152,32 @@ Returns a list with all the categories
 `GET '/podcasts/categories/<category>'` \
 Returns a list with all the podcasts with category="category"
 
-
 ## Retrieve an episode
 `GET '/podcasts/${podcastId}/episodes/${episodeId}'` \
 Returns an episode with all attributes.
+
+## Get the information about a user
+`GET '/user/<user_id>'` \
+Returns id, username, email and verified of the given user
+
+## Get all podcasts created by a user
+`GET '/user/created_podcasts/<user_id>'` \
+Get a list with all podcasts created by user_id
+
+## Edit podcast information
+`PUT '/podcasts/<id_podcast>'` \
+Expects body with the data to be changed, and applies the changes
+
+## Edit episode information
+`PUT '/episodes/<id_episodes>'` \
+Expects body with the data to be changed, and applies the changes
+
+## Delete podcast
+`DELETE '/podcasts/<id_podcast>'` \
+Also deletes all the linked data, like episodes of the podcast
+
+## Delete episode
+`DELETE '/episodes/<id_episode>'` \
+Also deletes all the linked data, like the current sec of play of all episodes
+
+
