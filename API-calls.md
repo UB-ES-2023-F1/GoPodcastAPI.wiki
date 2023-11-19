@@ -151,3 +151,8 @@ Returns a list with all the categories
 ### Podcasts of a certain category
 `GET '/podcasts/categories/<category>'` \
 Returns a list with all the podcasts with category="category"
+
+
+### Retrieve an episode
+`GET '/podcasts/${podcastId}/episodes/${episodeId}'` \
+Returns an episode with all attributes.
