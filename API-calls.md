@@ -153,6 +153,6 @@ Returns a list with all the categories
 Returns a list with all the podcasts with category="category"
 
 
-### Retrieve an episode
+## Retrieve an episode
 `GET '/podcasts/${podcastId}/episodes/${episodeId}'` \
 Returns an episode with all attributes.
