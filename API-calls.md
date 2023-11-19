@@ -156,7 +156,7 @@ Returns a list with all the podcasts with category="category"
 `GET '/podcasts/${podcastId}/episodes/${episodeId}'` \
 Returns an episode with all attributes.
 
-## Get the information about a user
+## Get the information of a user
 `GET '/user/<user_id>'` \
 Returns id, username, email and verified of the given user
 
