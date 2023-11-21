@@ -54,7 +54,7 @@ Returns a list with all the episodes of the given podcast id
 
 ### Retrieve a specific episode.
 `GET '/episodes/<id_episode>'` \
-Returns a specific episode with the following structure.
+Returns a specific episode with the following structure. \
 `{id: 1, description: 'example', title: 'example', audio: 'url of audio endpoint', id_podcast: 1}`
 
 ### Retrieve the audio of a given episode.
