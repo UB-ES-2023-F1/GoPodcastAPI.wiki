@@ -125,6 +125,17 @@ Return the list of comments of the episode.
     created_at: string,
     id_episode: string,
     id_user: string,
+    replies: {
+        id: string,
+        content: string,
+        created_at: string,
+        id_comment: string,
+        id_user: string,
+        user: {
+            id: string,
+            username: string,
+        },
+    }[],
     user: {
         id: string,
         username: string,
@@ -136,6 +147,12 @@ Return the list of comments of the episode.
 JSON with field `content`, with the content of the comment.
 ### Remove comment from episode
 `DELETE /episodes/<id_episode>/comments/<id_comment>` or `DELETE /comments/<id_comment>`\
+No body.
+### Add reply to comment
+`POST /comments/<id_comment>/replies`\
+JSON with field `content`, with the content of the reply.
+### Remove reply from comment
+`DELETE /replies/<id_reply>`\
 No body.
 
 
