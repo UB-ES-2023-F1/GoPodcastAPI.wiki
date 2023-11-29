@@ -186,6 +186,9 @@ The field `object` contains the data of the podcast or episode, whichever applic
     object: any,
 }[]
 ```
+### Clear user notifications
+`DELETE /notifications`\
+No body.
 
 ## User Profile
 ### Retrieve user information
