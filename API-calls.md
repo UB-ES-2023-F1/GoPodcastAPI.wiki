@@ -173,6 +173,20 @@ JSON with field `id`, the id of the user to add.
 `DELETE /follows/<id>`\
 No body.
 
+## Notifications
+### Retrieve user notifications
+`GET /notifications`\
+No body.\
+Return the list of notifications of the user.\
+The field `object` contains the data of the podcast or episode, whichever applicable.
+```
+{
+    id: string,
+    type: "new_podcast" | "new_episode",
+    object: any,
+}[]
+```
+
 ## User Profile
 ### Retrieve user information
 `GET /user/<user_id>`
