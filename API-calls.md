@@ -155,6 +155,23 @@ JSON with field `content`, with the content of the reply.
 `DELETE /replies/<id_reply>`\
 No body.
 
+## Follows
+### Retrieve follows
+`GET /follows`\
+No body.\
+Returns the users being followed by the authenticated user.
+```
+{
+    id: string
+    username: string
+}[]
+```
+### Add user to follows
+`POST /follows`\
+JSON with field `id`, the id of the user to add.
+### Remove user from follows
+`DELETE /follows/<id>`\
+No body.
 
 ## User Profile
 ### Retrieve user information
