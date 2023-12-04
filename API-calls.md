@@ -19,7 +19,8 @@ Returns string 'id' of the newly created podcast.
 
 ### Create episode
 `POST '/podcasts/<id_podcast>/episodes'` \
-FormData with fields: 'audio', 'title', 'description'.\
+FormData with fields: 'audio', 'title', 'description', 'tags'.\
+'tags' must be a string containing all tags separated by '#'
 Returns string 'id' of the newly created episode.
 
 ### Modify the current second of playback of an episode for a user
@@ -55,7 +56,7 @@ Returns a list with all the episodes of the given podcast id
 ### Retrieve a specific episode.
 `GET '/episodes/<id_episode>'` \
 Returns a specific episode with the following structure. \
-`{id: 1, description: 'example', title: 'example', audio: 'url of audio endpoint', id_podcast: 1}`
+`{id: 1, description: 'example', title: 'example', audio: 'url of audio endpoint',tags:["chill","cooking"] , id_podcast: 1}`
 
 ### Retrieve the audio of a given episode.
 `GET '/episodes/<id_episode>/audio'` \
