@@ -20,7 +20,7 @@ Returns string 'id' of the newly created podcast.
 ### Create episode
 `POST '/podcasts/<id_podcast>/episodes'` \
 FormData with fields: 'audio', 'title', 'description', 'tags'.\
-'tags' must be a string containing all tags separated by '#'
+'tags' must be a string containing all tags separated by '#'.\
 Returns string 'id' of the newly created episode.
 
 ### Modify the current second of playback of an episode for a user
