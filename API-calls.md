@@ -80,6 +80,15 @@ Returns the episodes in the stream later list of the authenticated user.
     id_podcast: string,
 }[]
 ```
+### Retrieve specific stream_later
+`GET /stream_later/<id_episode>`\
+No body.\
+Returns true if the episode specified is in the stream_later list of the authenticated user.
+```
+{
+    is_liked: bool
+}
+```
 ### Add episode to stream later
 `POST /stream_later`\
 JSON with field `id`, the id of the episode to add.
@@ -106,6 +115,15 @@ Returns the podcasts in the favorites list of the authenticated user.
     },
     category: string,
 }[]
+```
+### Retrieve specific favorite
+`GET /favorites/<id_podcast>`\
+No body.\
+Returns true if the podcast specified is in the favorites list of the authenticated user.
+```
+{
+    is_favorite: bool
+}
 ```
 ### Add episode to favorites
 `POST /favorites`\
